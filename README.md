@@ -12,7 +12,6 @@ The following is a non-exhaustive list of projects that incorporate parts of
 this repository in their build systems.
 
 * [GTK LLM Chat](https://github.com/icarito/gtk-llm-chat)
-* [Waydroid Helper](https://github.com/ayasa520/waydroid-helper)
 * [Fightsticker](https://github.com/zevlee/fightsticker)
 * [Passphraser](https://github.com/zevlee/passphraser)
 
